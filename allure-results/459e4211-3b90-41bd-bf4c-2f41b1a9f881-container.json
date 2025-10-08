@@ -1,0 +1,1 @@
+{"uuid": "c33f5441-a0b0-4788-8ee9-cd953e585de9", "children": ["92360c4c-b2a0-4729-b02b-842d2d01a81b"], "befores": [{"name": "new_user", "status": "passed", "start": 1759926804732, "stop": 1759926807356}], "afters": [{"name": "new_user::0", "status": "passed", "start": 1759926811591, "stop": 1759926813404}], "start": 1759926804732, "stop": 1759926813404}
